@@ -15,7 +15,14 @@ The analyses include comparisons with the conventional moment estimator, approxi
 - R
 - Optional: the `Rcpp` package and a compatible C++ compiler for accelerating the individual-based simulations.
 
-All other analyses use base R. The individual-based simulation script falls back to base R if Rcpp is unavailable or compilation fails.
+The analyses presented in the manuscript were conducted in the following computational environment:
+
+- R version 4.6.2 (2026-10-29)
+- Platform: aarch64-apple-darwin23
+- Operating system: macOS Sequoia 15.8.1
+- Rcpp version 1.1.2
+
+All scripts can be run using base R. The individual-based simulation script optionally uses Rcpp to accelerate computation and automatically falls back to a base R implementation if Rcpp is unavailable or compilation fails.
 
 ## Repository contents
 
